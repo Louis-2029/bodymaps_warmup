@@ -1,0 +1,1 @@
+current used machine: brtx606(10 RTX-A6000 GPUs)
