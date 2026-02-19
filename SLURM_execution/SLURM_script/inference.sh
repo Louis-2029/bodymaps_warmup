@@ -5,8 +5,6 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --time=01:00:00
-#SBATCH --mail-type=begin,end,fail
-#SBATCH --mail-user=ylu174@jhu.edu
 
 #SBATCH --cpus-per-task=6                  # CPU cores per task
 
